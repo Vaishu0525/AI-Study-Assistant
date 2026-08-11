@@ -1,36 +1,51 @@
-# 🎓 AI Study Assistant
+## 🤖 AI Tools Exploration
 
-## 📌 Project Description
+During this module, I explored different AI tools and learned how they can be used in daily work.
 
-AI Study Assistant is a simple AI-powered application that helps students understand different topics using Generative AI.
+### 1. ChatGPT
 
-The application allows users to enter a topic and generate explanations, notes, practice questions and important points.
+I used ChatGPT to:
 
-## 🎯 Objectives
+- Understand programming concepts
+- Generate and improve Python code
+- Find and fix errors
+- Create project documentation
+- Generate ideas for the mini project
 
-- Learn how AI tools can assist students
-- Understand Generative AI
-- Learn how to use an AI API
-- Build a simple AI-powered application
-- Improve learning and productivity
+### 2. Google Gemini
 
-## 🛠️ Technologies Used
+I used Gemini as the AI engine for my mini project.
 
-- Python
-- Streamlit
-- Google Gemini API
-- Google GenAI
+It generates:
 
-## ✨ Features
+- Simple explanations
+- Short notes
+- Practice questions
+- Important points
 
-- Simple Explanation
-- Short Notes
-- Practice Questions
-- Important Points
+### 3. Microsoft Copilot
 
-## ▶️ How to Run
+I explored Microsoft Copilot to understand how AI can assist with:
 
-Install the required libraries:
+- Coding suggestions
+- Research
+- Productivity
+- Generating ideas
 
-```bash
-pip install -r requirements.txt
+## 💻 How AI Helps with Coding
+
+AI tools can help developers understand code, generate code examples, identify errors and improve existing programs.
+
+## 🔎 How AI Helps with Research
+
+AI tools can help summarize information, explain difficult concepts and organize information for learning and research.
+
+## ⚡ How AI Helps with Productivity
+
+AI can help save time by generating content, summarizing information, creating ideas and assisting with repetitive tasks.
+
+## 🎓 Mini Project
+
+As part of this module, I built an AI-powered application called **AI Study Assistant**.
+
+The application uses Python, Streamlit and Google Gemini to help students learn different topics.
